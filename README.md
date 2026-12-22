@@ -4,15 +4,15 @@
   <img src="assets/logo.svg" width="176" alt="Trustworthy Medical MLLM shield logo"/>
 </p>
 
-# Trustworthy Medical Multimodal Large Language Models: A Survey of Taxonomy, Evaluation, and Benchmark
+# Trustworthy Multimodal Large Language Models in Medicine
 
-<p><strong>Official Repository for the Survey Paper</strong><br/><sub>Paper resources · structured taxonomy · curated literature · evaluation protocols</sub></p>
+<p><strong>Official Repository for the Review Paper</strong><br/><sub>Paper resources · structured taxonomy · curated literature · evaluation protocols</sub></p>
 
 <p>
   <img src="https://img.shields.io/badge/Repository-Official%20Paper%20Companion-0f766e?style=flat-square" alt="Official paper companion repository">
   <a href="https://github.com/junyuanM/Trustworthy-Medical-MLLMs-Survey/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-16a34a?style=flat-square" alt="PRs Welcome"></a>
   <img src="https://img.shields.io/github/stars/junyuanM/Trustworthy-Medical-MLLMs-Survey?style=flat-square" alt="GitHub Stars">
-  <img src="https://img.shields.io/badge/Last_Update-2026_Q3-2563eb?style=flat-square" alt="Last Updated 2026 Q3">
+  <img src="https://img.shields.io/badge/Last_Update-2026_Q4-2563eb?style=flat-square" alt="Last Updated 2026 Q4">
   <img src="https://img.shields.io/badge/Paper-In_Preparation-7c3aed?style=flat-square" alt="Paper in preparation">
   <img src="https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square" alt="MIT License">
 </p>
@@ -28,7 +28,7 @@
 
 </div>
 
-This is the official companion repository for **“Trustworthy Medical Multimodal Large Language Models: A Survey of Taxonomy, Evaluation, and Benchmark.”** It connects **four clinical scales** with **six trustworthiness dimensions** and the evaluation protocols needed to study them. The paper link and formal citation will be added when the preprint is publicly released.
+This is the official companion repository for **“Trustworthy Multimodal Large Language Models in Medicine.”** It connects **four clinical scales** with **six coupled trustworthiness dimensions** and the lifecycle evaluation protocols needed to study them. The paper link and formal citation will be added when the manuscript is publicly released.
 
 ## Maintainers
 
@@ -40,7 +40,8 @@ This is the official companion repository for **“Trustworthy Medical Multimoda
 
 ## 📢 News
 
-- **[2026-08-10]** 🖼️ Published the complete seven-figure survey framework: overview plus six trustworthiness dimensions.
+- **[2026-12-22]** 🔄 Updated manuscript title, author citation metadata, and curated literature/benchmark tables to align with the latest review revision.
+- **[2026-08-10]** 🖼️ Published the complete seven-figure framework: overview plus six trustworthiness dimensions.
 - **[2026-08-10]** ✨ Established the official paper repository with a clear visual identity, quick navigation, and a contribution-ready taxonomy.
 - **[2026-08-10]** 🎉 Released the initial public list with curated seed papers, evaluation resources, and validation rules.
 
@@ -110,7 +111,7 @@ An entry is in scope when it satisfies at least one of the following:
 | Neutral language | Avoid unsupported claims such as “first,” “best,” “expert-level,” or “clinically validated.” |
 | Explicit adjacency | Mark general-domain or unimodal work **Adjacent** and state its medical-MLLM relevance. |
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -137,7 +138,7 @@ An entry is in scope when it satisfies at least one of the following:
   <img src="https://img.shields.io/badge/Population-Cohort%20%26%20system-b45309?style=flat-square" alt="Population scale">
 </p>
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -248,7 +249,7 @@ The entries below are an initial curated seed set from the current manuscript. T
 | **Med-Gemini** | Preprint, 2024 | [Paper](https://arxiv.org/abs/2404.18416) | Broad medical reasoning and multimodal assistance | Generalist medical AI family spanning multiple healthcare tasks and modalities. |
 | **Agent Hospital** | Preprint, 2024 | [Paper](https://arxiv.org/abs/2405.02957) | Simulated hospital and clinical workflow | Multi-agent simulation of healthcare interactions for training and evaluation. |
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -339,9 +340,12 @@ The survey develops a dedicated visual framework for every trustworthiness dimen
 | **SafeBench** | IJCV, 2025 | [Paper](https://doi.org/10.1007/s11263-025-02613-1) | General multimodal models | **Adjacent:** general MLLM safety benchmark relevant to medical stress testing. |
 | **PathVG** | MICCAI, 2025 | [Paper](https://doi.org/10.1007/978-3-032-05169-1_44) | Pathology vision-language grounding | Uses visual grounding as inspectable evidence for pathology outputs. |
 | **MedVLM-R1** | MICCAI, 2025 | [Paper](https://doi.org/10.1007/978-3-032-04981-0_32) | Medical images and reasoning | Studies reasoning behavior in medical vision-language models. |
-| **ScanReason** | MICCAI, 2024 | [Paper](https://doi.org/10.1007/978-3-031-73242-3_9) | 3D medical imaging and language | Connects volumetric image understanding with explicit reasoning. |
+| **ScanReason** | ECCV, 2024 | [Paper](https://doi.org/10.1007/978-3-031-73242-3_9) | 3D medical imaging and language | Connects volumetric image understanding with explicit reasoning. |
+| **MC-CXR** | Findings of EMNLP, 2026 | — | Chest X-ray and clinical context | Evaluates context-induced disruption in multimodal vision-language models. |
+| **Sorin et al.** | JAMIA Open, 2025 | [Paper](https://doi.org/10.1093/jamiaopen/ooaf073) | Radiology report classification | Quantifies prompt and data perturbation sensitivity in clinical LLMs. |
+| **Saha et al.** | npj Digital Medicine, 2026 | [Paper](https://doi.org/10.1038/s41746-026-03000-x) | Multimodal clinical decision support | Systematic review of fairness evaluation and mitigation in multimodal healthcare AI. |
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -367,8 +371,12 @@ The survey develops a dedicated visual framework for every trustworthiness dimen
 | **MedSafetyBench** | COLING, 2025 | [Paper](https://arxiv.org/abs/2403.03744) | Medical safety | **Adjacent:** language-only benchmark with a medically grounded safety taxonomy. |
 | **PromptSmooth** | MICCAI, 2024 | [Paper](https://doi.org/10.1007/978-3-031-72390-2_65) | Prompt robustness | Evaluates stability under prompt variation. |
 | **FairCLIP** | CVPR, 2024 | [Paper](https://doi.org/10.1109/CVPR52733.2024.01168) | Group fairness | Measures and mitigates fairness gaps in medical vision-language learning. |
+| **MedHEval** | Preprint, 2025 | [Paper](https://doi.org/10.48550/arXiv.2503.02157) | Medical LVLM hallucinations | Benchmarks hallucination types and mitigation strategies across 11 models. |
+| **AgentClinic** | npj Digital Medicine, 2026 | [Paper](https://doi.org/10.1038/s41746-026-02674-7) | Multimodal clinical agents | Evaluates multi-turn diagnostic dialogue and tool use in simulated clinical settings. |
+| **3MDBench** | EMNLP, 2025 | — | Multimodal multi-agent dialogue | Real-world telemedicine benchmark spanning 2,996 cases and 34 diagnoses. |
+| **PatientSim** | NeurIPS, 2025 | — | Clinical patient simulator | Evaluates interactive clinical dialogue across 37 persona combinations from MIMIC-ED/IV. |
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -392,7 +400,7 @@ The survey develops a dedicated visual framework for every trustworthiness dimen
 | **MedAgentBench** | Evaluation of agents interacting with clinical environments | [Paper](https://doi.org/10.1056/AIdbp2500144) |
 | **MedSafetyBench** | Medically grounded safety taxonomy and benchmark | [Paper](https://arxiv.org/abs/2403.03744) |
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -428,7 +436,7 @@ Omit unavailable links rather than adding empty placeholders. Use only official 
 
 Before opening a pull request, check that every URL resolves and that the entry is not already listed under another name.
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -437,16 +445,16 @@ Before opening a pull request, check that every URL resolves and that the entry 
 The manuscript is in preparation. Its formal BibTeX entry will be added after the preprint receives a permanent public identifier. Until then, the repository can be cited as:
 
 ```bibtex
-@misc{trustworthy-medical-mllms-survey-2026,
-  title  = {Trustworthy Medical Multimodal Large Language Models: A Survey of Taxonomy, Evaluation, and Benchmark},
-  author = {Li, Qiankun and Mao, Junyuan and Li, Jinyue and Hao, Rui and Chen, Huabao and Chen, Guanyu and Meng, Linghao and others},
+@misc{li2026trustworthy,
+  title  = {Trustworthy Multimodal Large Language Models in Medicine},
+  author = {Li, Qiankun and Liao, Jingchi and Mao, Junyuan and Li, Jinyue and Hao, Rui and Chen, Huabao and Chen, Guanyu and Meng, Linghao and others},
   year   = {2026},
   url    = {https://github.com/junyuanM/Trustworthy-Medical-MLLMs-Survey},
   note   = {Official companion repository; formal paper citation forthcoming}
 }
 ```
 
-<p align="right"><a href="#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark">Back to Top</a></p>
+<p align="right"><a href="#trustworthy-multimodal-large-language-models-in-medicine">Back to Top</a></p>
 
 ---
 
@@ -458,8 +466,8 @@ The curated list and repository maintenance materials are released under the [MI
 
 <img src="https://img.shields.io/badge/If%20this%20repo%20helps-Star%20it-111827?style=for-the-badge&logo=github&logoColor=white" alt="Star this repository">
 
-<p><strong>Official resources for the Trustworthy Medical Multimodal Large Language Models survey.</strong></p>
+<p><strong>Official resources for Trustworthy Multimodal Large Language Models in Medicine.</strong></p>
 
-[Back to Top](#trustworthy-medical-multimodal-large-language-models-a-survey-of-taxonomy-evaluation-and-benchmark)
+[Back to Top](#trustworthy-multimodal-large-language-models-in-medicine)
 
 </div>
